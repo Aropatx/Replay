@@ -18,13 +18,13 @@ Wersja 2.0.1 wymaga jednorazowej ręcznej aktualizacji, aby otrzymać obsługę 
 
 ## Wymagania i instalacja
 
-Windows 10 1809 lub nowszy / Windows 11, 64-bit. Pobierz Replay-Setup.exe i uruchom instalator. Pakiet zawiera .NET Desktop Runtime, FFmpeg i ffprobe.
+Windows 10 1809 lub nowszy / Windows 11, 64-bit. Pobierz Replay-Setup.exe i uruchom instalator. Instalator ma ok. 37 MB i zawiera wszystko, czego Replay potrzebuje.
 
 Przed ręczną aktualizacją zapisz potrzebny klip i zakończ Replay przez menu ikony w zasobniku.
 
 ## Funkcje
 
-Bufor nagrania, zapis klipów, zrzuty ekranu, nagrywanie dźwięku systemowego i mikrofonu oraz biblioteka nagrań.
+Bufor nagrania, zapis klipów, nagrywanie bez limitu długości, zrzuty ekranu, dźwięk systemowy i mikrofon, biblioteka nagrań, przycinanie, eksport (pion, kwadrat, wybrany rozmiar pliku), GIF-y i łączenie klipów.
 
 ## Pierwszy klip
 
